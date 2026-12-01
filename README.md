@@ -4,6 +4,7 @@ Compte rendu et méthode de test de sécurité de l’application Recto. Le trav
 
 ## Documents principaux
 
+- [Sujet officiel du hackathon (PDF)](scope-ctf.pdf) : consignes Recto et périmètre de l’exercice.
 - [Compte rendu](COMPTE_RENDU.md) : travail effectué, résultats et points à approfondir.
 - [Plan de test et avancement](PLAN_DE_TEST.md) : ordre des phases et correspondance entre les protocoles et les résultats présentés.
 - [Périmètre et règles communes](pentest/00-perimetre.md) : séparation recette et production, limites et conditions d’arrêt.
@@ -31,4 +32,4 @@ Les fiches décrivent les méthodes de vérification ; elles ne signifient pas q
 
 ## Référence
 
-Recto, *Consignes de l’exercice de test d’intrusion*, 12 novembre 2026. Les coordonnées de connexion et les informations sensibles ne sont pas incluses. Les références OWASP de méthode sont regroupées dans la [fiche de restitution](pentest/10-restitution.md#références-de-méthode).
+Recto, *Consignes de l’exercice de test d’intrusion*, 12 novembre 2026. Les références OWASP de méthode sont regroupées dans la [fiche de restitution](pentest/10-restitution.md#références-de-méthode).
