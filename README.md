@@ -1,6 +1,6 @@
 # Recto Hackathon
 
-Compte rendu individuel et méthode de test de sécurité de l’application Recto. Le travail porte sur les accès, l’authentification, les entrées utilisateur et l’exposition des données, dans les limites définies par le sujet.
+Compte rendu et méthode de test de sécurité de l’application Recto. Le travail porte sur les accès, l’authentification, les entrées utilisateur et l’exposition des données, dans les limites définies par le sujet.
 
 ## Documents principaux
 
